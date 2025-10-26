@@ -1,0 +1,3 @@
+cd /path/where/you/want/project  
+git clone https://github.com/dunyo2088-source/umida-portifillo.git
+cd umida-portifillo
